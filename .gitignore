@@ -1,0 +1,6 @@
+# build products and local files are not configuration items
+__pycache__/
+build/
+dist/
+*.log
+.venv/
