@@ -3,7 +3,8 @@
 
 def write_lines(path, lines):
     with open(path, "w") as f:
-        f.write("\n".join(lines) + "\n")
+        if lines:
+            f.write("\n".join(lines) + "\n")
 
 
 def write_csv(path, rows):
