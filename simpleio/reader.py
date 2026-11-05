@@ -2,6 +2,7 @@
 
 
 def read_all(path):
+    """Deprecated: use open(path).read()."""
     with open(path, encoding="utf-8") as f:
         return f.read()
 
