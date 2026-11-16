@@ -9,8 +9,7 @@ def read_all(path):
 
 def read_lines(path):
     with open(path, encoding="utf-8") as f:
-        text = f.read()
-    return text.splitlines() if text else []
+        return [line.rstrip("\n") for line in f if line.strip()]
 
 
 def count_lines(path):
